@@ -12,9 +12,9 @@ UML Diagram
 Youtube link
 
 
-References
-[Someone Github source code](https://gist.github.com/madan712/3912272)
-[Java2blog](https://java2blog.com/how-to-write-excel-files-in-java-using/)
-[How to do in java](https://howtodoinjava.com/apache-commons/readingwriting-excel-files-in-java-poi-tutorial/)
-[java code geeks](https://examples.javacodegeeks.com/core-java/writeread-excel-files-in-java-example/)
-And other stackoverflow answers i couldn't find it anymore
+References :
+[Someone Github source code](https://gist.github.com/madan712/3912272), 
+[Java2blog](https://java2blog.com/how-to-write-excel-files-in-java-using/), 
+[How to do in java](https://howtodoinjava.com/apache-commons/readingwriting-excel-files-in-java-poi-tutorial/), 
+[java code geeks](https://examples.javacodegeeks.com/core-java/writeread-excel-files-in-java-example/), 
+And other stackoverflow answers i couldn't find it anymore.
